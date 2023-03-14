@@ -143,9 +143,16 @@ Human computer interface
 - DNS 
 
 
-What Is Wireshark and How Is It Used?
+# [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it) 
 
-Feel free to stop at “How to Use Wireshark”
 What is Wireshark?
+Wireshark is a network protocol analyzer or an application that captures packets from a network connection; such as from your computer to your home office or the internet. 
+
 What is a packet?
+A given name to a discrete unit of data in a typical Ethernet network.
+
+
 What 3 high-level things does Wireshark accomplish?
+1. Packet Capture: Wireshark listens to a network connection in real-time, grabs entire streams of traffic; tens of thousands at a time. 
+2. Filtering: Able to filter data to obtain information you need to see. 
+3. Visualization: Allows to visualize entire conversations and network streams. 
