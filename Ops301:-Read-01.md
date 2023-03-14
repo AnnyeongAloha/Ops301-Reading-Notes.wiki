@@ -13,23 +13,16 @@ Review the Submission Instructions for guidance on completing and submitting thi
 Reading
 Layers of OSI Model
 
-What does “OSI” stand for?
-List the 7 layers of the OSI model and what each one is responsible for.
-Which layers are the “hardware layers”? What does that mean?
-Which layers are the “software layers”? What does that mean?
-What Is Wireshark and How Is It Used?
 
-Feel free to stop at “How to Use Wireshark”
-What is Wireshark?
-What is a packet?
-What 3 high-level things does Wireshark accomplish?
+
+
 Videos
 Understanding the OSI Model
 Data Communication
 Packet, routers, and reliability
 
 # Layers of OSI Model
-
+## What does “OSI” stand for?
 ## OSI: **Open Systems Interconnection**:
 
  Developed by **International Organization for Standardization** in 1984. 
@@ -37,6 +30,9 @@ Packet, routers, and reliability
  - 7 layer architecture that work collaboratively to transmit the data from one person to another.
 
 ![Alt text](https://media.geeksforgeeks.org/wp-content/uploads/computer-network-osi-model-layers.png)
+
+
+### List the 7 layers of the OSI model and what each one is responsible for.
 
 ## **1. Physical Layer (Layer1):**
 
@@ -65,6 +61,10 @@ Various transmission modes possible:
 * full-duplex
 
 ***Hub, Repeater, Modem, Cables are Physical Layer devices.***
+Hub: older
+Switch:newer; replace the Hub with a switch. 
+
+### Which layers are the “hardware layers”? What does that mean?
 
 ***Network Layer, Data Link Layer, and Physical Layer are also known as Lower Layers or Hardware Layers.***
 
@@ -102,8 +102,50 @@ the destination host will reply with its MAC address.
 
 
 
- ***Switch & Bridge are Data Link Layer devices.***
+ ***Switch & Bridge, are Data Link Layer devices.***
 
  # Network Layer (Layer3)
+Logical paths between systems
+Routing
+Packet sequencing
+Devices: Firewalls, routers, switches (layer2 vs. layer3(VLANS))
 
- 
+ # Transport Layer (Layer4)
+End-to-end delivery of a complete message. 
+Protocol: 
+TCP: Transmission Access Control; connection based. 
+Confirmation things are received on the other end. 
+UDP: User Datagram Control; connectionless, just sending out information. Used in VOIP(VoiceOverIP)
+Packets don't matter
+
+Which layers are the “software layers”? What does that mean?
+
+ # Sesion Layer (Layer5)
+-Established and manages sessions between applications
+-Authentication
+***Session: Communication channel between devices (i.e. SSH, RDP)***
+ # Presentation Layer (Layer6)
+Getting data into a usable form:
+- encryption
+- compression (zipfiles)
+- ASCII ()
+- jpeg, gif
+
+End Point Devices:
+- PCs
+- Phones
+- Printers 
+ # Application Layer (Layer7)
+Human computer interface
+- HTTP(s)
+- FTP
+- POP
+- DNS 
+
+
+What Is Wireshark and How Is It Used?
+
+Feel free to stop at “How to Use Wireshark”
+What is Wireshark?
+What is a packet?
+What 3 high-level things does Wireshark accomplish?
