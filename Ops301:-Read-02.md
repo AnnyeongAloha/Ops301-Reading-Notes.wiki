@@ -1,3 +1,5 @@
+Justin 'Sage' Tabios
+14 Mar 2023
 # Ops301: Read-02: Network scanning with NMAP
 
 [What is a Port Scanner and How Does it Work?](https://www.varonis.com/blog/port-scanning-techniques)
