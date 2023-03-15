@@ -33,13 +33,12 @@ Represent the number of octets in the subnet mask.
 # [What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
 
 ## In your own words, describe network segmentation.
-Network segmentation is when the network or network zones are separated by devices such as bridges, swithces and routers. 
+Network segmentation is when the network or network zones are separated by devices such as bridges, switches and routers. 
 
 ## Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
 I wouldn't agree with this because firewalls a very strict and follow established firewalls rules, but don't do everything to protect assets. 
 
-Network segmentations allows the dead-ends for threat actors. 
-
+Network segmentations allows the dead-ends for threat actors. Network segmentations also allows for better protection of an organization's digital assets by boosting overall security policy in which it limits access privileges to those who need it, protecting the network from a spectrum of cyberattacks.
 ## What is a screened subnet?
 subnetworks that expose externally facing systems. Handshakes takes place on your network. 
 ## Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
