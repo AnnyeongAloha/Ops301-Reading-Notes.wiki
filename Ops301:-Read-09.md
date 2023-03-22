@@ -8,7 +8,14 @@ Review the Submission Instructions for guidance on completing and submitting thi
 Reading
 [How to capture network traffic? SPAN vs TAP](https://accedian.com/blog/capture-network-traffic-span-vs-tap/)
 
-What are the differences between SPAN and TAP?
-What types of network devices can support network traffic mirroring?
-How can network traffic mirroring be used for network security?
-Are there any legal or ethical considerations when using network traffic mirroring?
+## What are the differences between SPAN and TAP?
+
+
+## What types of network devices can support network traffic mirroring?
+
+
+## How can network traffic mirroring be used for network security?
+
+
+
+## Are there any legal or ethical considerations when using network traffic mirroring?
