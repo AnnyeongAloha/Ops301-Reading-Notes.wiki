@@ -4,7 +4,7 @@ Below you will find reading material and additional resources that support today
 Review the Submission Instructions for guidance on completing and submitting this assignment.
 
 # Reading
-## What is Active Directory?
+## [What is Active Directory?](https://www.cyberark.com/what-is/active-directory/)
 Active Directory is Microsoft's directory and identity management service for Windows domain networks. 
 
 ## What exactly is “Active Directory” and are the key services it provides?
