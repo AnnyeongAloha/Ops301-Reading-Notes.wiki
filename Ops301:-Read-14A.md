@@ -16,10 +16,15 @@ It became the narrative that computers and computer science were strictly geared
 
 
 # Videos
-## Review the data: Employee breakdown of key technology companies
+## [Review the data: Employee breakdown of key technology companies](https://informationisbeautiful.net/visualizations/diversity-in-tech/)
 
-# Ask the question: Why diversity matters to your tech company
+# [Ask the question: Why diversity matters to your tech company](https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/)
 
 # When are diversity efforts most successful?
+Most successful when they're driven by a commitment from company leaders. 
 # Why do diverse companies perform better?
+Diverse companies perfrom better because it makes teams smarter and more creative. Strong correlation between diverse organizations and positive financial outcomes. 
+
 # Give an example of how a diverse company can serve a diverse user base or vise-versa.
+
+Walker & Company CEO Tristan Walker recently observed: "If more black people were building features or striking partnerships at Twitter, perhaps they’d have a great idea" for more effectively engaging black users.  
