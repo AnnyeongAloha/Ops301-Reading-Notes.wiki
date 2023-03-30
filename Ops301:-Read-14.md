@@ -13,7 +13,8 @@ Review the Submission Instructions for guidance on completing and submitting thi
 - Can be associated with single or numerous Active Directory container. 
 - Determine the home page that a user sees when they launch their internet browser after logging onto domain. 
 Admins can use GPOs to define which network-conencted printers appear on the list of available printers after a user in specific AD OU logs onto domain.
-![Alt text](Screenshot%202023-03-30%20043636.png)
+![Uploading Screenshot 2023-03-30 043636.png…]()
+
 ### Name and describe different ways GPOs can benefit security.
 
 - GPOs benefit security by preventing externa and interal attacks/threats. 
@@ -22,3 +23,8 @@ Admins can use GPOs to define which network-conencted printers appear on the lis
 - Health Checking
 
 ### How can the acronym “LSDOU” help you figure out which policies are in effect?
+Local
+Site
+Domain
+Organizational unit
+If there's a conflicting of policies in LSDOU, the last applied policies win out. 
